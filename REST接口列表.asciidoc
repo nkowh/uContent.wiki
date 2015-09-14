@@ -1,0 +1,659 @@
+<body>
+
+
+
+<div><h1>创建文档类型</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 790
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre>{
+	"name": "jmtest",
+	"displayName": "jmtest_name",
+	"description": "jmtest_description",
+	"properties": [
+		{
+			"name": "aaa",
+			"type": "string",
+			"pattern": "",
+			"promptMessage": "",
+			"index": "not_analyzed",
+			"defaultValue": "",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"order": 3
+		},
+		{
+			"name": "bbb",
+			"type": "integer",
+			"pattern": "",
+			"promptMessage": "",
+			"index": "not_analyzed",
+			"defaultValue": "",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"order": 2
+		},
+		{
+			"name": "ccc",
+			"type": "boolean",
+			"pattern": "",
+			"promptMessage": "",
+			"index": "not_analyzed",
+			"defaultValue": "",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"order": 1
+		}
+	]
+}</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=5E2666A5969863F043502FCCA0517851; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 21
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"acknowledged": true
+}</pre></div></div><div><h1>获取所有文档类型</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=35C385E492E04651170B18F641B41D38; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 161
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"documentTypes": [
+		{
+			"name": "testy",
+			"displayName": "testy",
+			"description": "testy"
+		},
+		{
+			"name": "jmtest",
+			"displayName": "jmtest_name",
+			"description": "jmtest_description"
+		}
+	]
+}</pre></div></div><div><h1>获取文档类型</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=49F2C696B217CC8159269289C9AF558B; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 534
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"properties": [
+		{
+			"name": "aaa",
+			"type": "string",
+			"index": "not_analyzed",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"defaultValue": "",
+			"pattern": "",
+			"promptMessage": "",
+			"order": "3"
+		},
+		{
+			"name": "bbb",
+			"type": "integer",
+			"index": "not_analyzed",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"defaultValue": "",
+			"pattern": "",
+			"promptMessage": "",
+			"order": "2"
+		},
+		{
+			"name": "ccc",
+			"type": "boolean",
+			"index": "not_analyzed",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"defaultValue": "",
+			"pattern": "",
+			"promptMessage": "",
+			"order": "1"
+		}
+	]
+}</pre></div></div><div><h1>修改文档类型</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 1013
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre>{
+	"name": "jmtest",
+	"displayName": "jmtest_name",
+	"description": "jmtest_description",
+	"properties": [
+		{
+			"name": "aaa",
+			"type": "string",
+			"pattern": "",
+			"promptMessage": "",
+			"index": "not_analyzed",
+			"defaultValue": "",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"order": 3
+		},
+		{
+			"name": "bbb",
+			"type": "integer",
+			"pattern": "",
+			"promptMessage": "",
+			"index": "not_analyzed",
+			"defaultValue": "",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"order": 2
+		},
+		{
+			"name": "ccc",
+			"type": "boolean",
+			"pattern": "",
+			"promptMessage": "",
+			"index": "not_analyzed",
+			"defaultValue": "",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"order": 1
+		},
+		{
+			"name": "ddd",
+			"type": "string",
+			"pattern": "",
+			"promptMessage": "",
+			"index": "not_analyzed",
+			"defaultValue": "",
+			"indexAnalyzer": "",
+			"searchAnalyzer": "",
+			"required": false,
+			"order": 4
+		}
+	]
+}</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=76E29462A9AB9E69E3FB80E1EEA34D47; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 21
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"acknowledged": true
+}</pre></div></div><div><h1>创建文档_流</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Length: 1121
+Content-Type: multipart/form-data; boundary=wEL91a7wsG_lEC1kaPRLa9GR9cNQFkl
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre>--wEL91a7wsG_lEC1kaPRLa9GR9cNQFkl
+Content-Disposition: form-data; name="aaa"
+Content-Type: text/plain; charset=US-ASCII
+Content-Transfer-Encoding: 8bit
+
+test123456
+--wEL91a7wsG_lEC1kaPRLa9GR9cNQFkl
+Content-Disposition: form-data; name="bbb"
+Content-Type: text/plain; charset=US-ASCII
+Content-Transfer-Encoding: 8bit
+
+567
+--wEL91a7wsG_lEC1kaPRLa9GR9cNQFkl
+Content-Disposition: form-data; name="ccc"
+Content-Type: text/plain; charset=US-ASCII
+Content-Transfer-Encoding: 8bit
+
+true
+--wEL91a7wsG_lEC1kaPRLa9GR9cNQFkl
+Content-Disposition: form-data; name="name"
+Content-Type: text/plain; charset=US-ASCII
+Content-Transfer-Encoding: 8bit
+
+????
+--wEL91a7wsG_lEC1kaPRLa9GR9cNQFkl
+Content-Disposition: form-data; name="stream"; filename="banner.txt"
+Content-Type: 
+Content-Transfer-Encoding: binary
+
+&lt;actual file content, not shown here&gt;
+--wEL91a7wsG_lEC1kaPRLa9GR9cNQFkl--
+</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=F493AEAABCD03F4D1EC689E80A5E8F6C; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 90
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "jmtest",
+	"_id": "AU_KzN73jubKdypdH3Du",
+	"_version": 1,
+	"_created": true
+}</pre></div></div><div><h1>创建文档</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 47
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre>{
+	"aaa": "zbc",
+	"name": "没有流的文档"
+}</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=6484EC42E1E75CF9CB702F630A4AFA57; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 90
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "jmtest",
+	"_id": "AU_KzN8WjubKdypdH3Dw",
+	"_version": 1,
+	"_created": true
+}</pre></div></div><div><h1>获取文档</h1><div><h3>requestHeader</h3><pre>Connection: close
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=CF026B58150EA5FFB030AEA0B72D5171; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 308
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"aaa": "zbc",
+	"lastUpdatedBy": "admin",
+	"_index": "yy",
+	"createdBy": "admin",
+	"_acl": [
+		{
+			"permission": [
+				"read",
+				"write"
+			],
+			"user": "admin"
+		}
+	],
+	"_type": "jmtest",
+	"name": "没有流的文档",
+	"lastUpdatedOn": "2015-09-14T15:38:41.382",
+	"_id": "AU_KzN8WjubKdypdH3Dw",
+	"_version": 1,
+	"createdOn": "2015-09-14T15:38:41.382",
+	"_found": true
+}</pre></div></div><div><h1>获取文档_流_元数据</h1><div><h3>requestHeader</h3><pre>Connection: close
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=600A6FD319E03090FCB249152556B0EE; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 129
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>[
+	{
+		"streamId": "TE9TRl9MaWxhbmRyYSBOZXJhbWFuaV8xNDQyMjE0OTk0MTUzLDQxOTIsMjYy",
+		"length": 262,
+		"streamName": "stream",
+		"contentType": ""
+	}
+]</pre></div></div><div><h1>获取文档_流</h1><div><h3>requestHeader</h3><pre>Connection: close
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=84724CA941C19FA1F63FC3B86311EFC5; Path=/; HttpOnly
+Content-Type: ;charset=UTF-8
+Content-Length: 262
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>        ____            _             _
+ _   _ / ___|___  _ __ | |_ ___ _ __ | |_
+| | | | |   / _ \| '_ \| __/ _ \ '_ \| __|
+| |_| | |__| (_) | | | | ||  __/ | | | |_
+ \__,_|\____\___/|_| |_|\__\___|_| |_|\__|
+  :: Nikoyo uContent ::        (v8.0.0.RELEASE)</pre></div></div><div><h1>查询文档</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=03814B96C91DAE8B35314C06405AE605; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 26
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"total": 0,
+	"documents": []
+}</pre></div></div><div><h1>删除文档</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Length: 0
+Content-Type: text/plain; charset=UTF-8
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=5C24A5DF89D207590B165C410FFFF26A; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 88
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "jmtest",
+	"_id": "AU_KzN8WjubKdypdH3Dw",
+	"_version": 2,
+	"_found": true
+}</pre></div></div><div><h1>创建组</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 54
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre>{
+	"groupId": "testg",
+	"groupName": "testgname"
+}</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=8751598539C69DFD8717CB8381B08AAE; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 74
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "group",
+	"_id": "testg",
+	"_version": 19,
+	"created": true
+}</pre></div></div><div><h1>创建用户</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 117
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre>{
+	"userId": "wangshushu",
+	"userName": "王叔叔",
+	"email": "wangshushu@caoliu.com",
+	"password": "123456"
+}</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=80A185741559735DA0869E1B5E7EE379; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 78
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "user",
+	"_id": "wangshushu",
+	"_version": 19,
+	"created": true
+}</pre></div></div><div><h1>组添加用户</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 24
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre>{
+	"users": [
+		"wangshushu"
+	]
+}</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=993A6764726C10C1760454FA74321E0F; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 78
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "group",
+	"_id": "testg",
+	"_version": 20,
+	"_isCreated": false
+}</pre></div></div><div><h1>获取用户</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=636EC3261AD20F4D5E870B5341FF30C3; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 218
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"lastUpdatedBy": null,
+	"password": "123456",
+	"createdBy": "admin",
+	"lastUpdatedOn": null,
+	"_id": "wangshushu",
+	"userName": "王叔叔",
+	"userId": "wangshushu",
+	"createdOn": "2015-09-14T07:38:41.561Z",
+	"email": "wangshushu@caoliu.com"
+}</pre></div></div><div><h1>修改用户</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 28
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre>{
+	"userName": "叔叔"
+}</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=DB069C38FE23E8F5E81CDC2F6A513533; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 82
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "user",
+	"_id": "wangshushu",
+	"_version": 20,
+	"_isCreated": false
+}</pre></div></div><div><h1>查询用户</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=9D590C82FF2AB9EFD1B9EBBF00553D5A; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 22
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"total": 0,
+	"users": []
+}</pre></div></div><div><h1>删除组</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 0
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=4DAC92CF2B36A1C578CEE7F10082FB75; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 72
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "group",
+	"_id": "testg",
+	"_version": 21,
+	"found": true
+}</pre></div></div><div><h1>删除用户</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Type: application/json
+Content-Length: 0
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=6A35BD1319A4A03E6B5049BB403DD60B; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 76
+Date: Mon, 14 Sep 2015 07:38:41 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"_index": "yy",
+	"_type": "user",
+	"_id": "wangshushu",
+	"_version": 21,
+	"found": true
+}</pre></div></div><div><h1>删除文档类型</h1><div><h3>requestHeader</h3><pre>Connection: close
+Content-Length: 0
+Content-Type: text/plain; charset=ISO-8859-1
+Host: localhost:8080
+User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
+Authorization: Basic YWRtaW46MTIzNDU2
+</pre></div><div><h3>queryString</h3><pre></pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST,GET,OPTIONS,DELETE,PATCH,MERGE
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: x-requested-with
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: JSESSIONID=39FA98236922CE4F70F2696110B7F8B0; Path=/; HttpOnly
+Content-Type: application/json;charset=UTF-8
+Content-Length: 21
+Date: Mon, 14 Sep 2015 07:38:42 GMT
+Connection: close
+</pre></div><div><h3>responseData</h3><pre>{
+	"acknowledged": true
+}</pre></div></div></body>
