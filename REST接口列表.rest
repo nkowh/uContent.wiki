@@ -1,5 +1,3 @@
-<body>
-
 
 
 <div><h1>创建文档类型</h1><div><h3>requestHeader</h3><pre>Connection: close
@@ -656,4 +654,4 @@ Date: Mon, 14 Sep 2015 07:38:42 GMT
 Connection: close
 </pre></div><div><h3>responseData</h3><pre>{
 	"acknowledged": true
-}</pre></div></div></body>
+}</pre></div></div>
