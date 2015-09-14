@@ -1,5 +1,3 @@
-
-
 <div><h1>创建文档类型</h1><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 790
