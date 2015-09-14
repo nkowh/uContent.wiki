@@ -1,4 +1,5 @@
-<div><h1>创建文档类型</h1><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+
+<div><h1>创建文档类型</h1><div><h3>url</h3><pre>http://localhost:8080/svc/types</pre></div><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 790
 Host: localhost:8080
@@ -60,7 +61,7 @@ Date: Mon, 14 Sep 2015 07:38:41 GMT
 Connection: close
 </pre></div><div><h3>responseData</h3><pre>{
 	"acknowledged": true
-}</pre></div></div><div><h1>获取所有文档类型</h1><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>获取所有文档类型</h1><div><h3>url</h3><pre>http://localhost:8080/svc/types</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
@@ -90,7 +91,7 @@ Connection: close
 			"description": "jmtest_description"
 		}
 	]
-}</pre></div></div><div><h1>获取文档类型</h1><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>获取文档类型</h1><div><h3>url</h3><pre>http://localhost:8080/svc/types/jmtest</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
@@ -146,7 +147,7 @@ Connection: close
 			"order": "1"
 		}
 	]
-}</pre></div></div><div><h1>修改文档类型</h1><div><h3>method</h3><pre>PUT</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>修改文档类型</h1><div><h3>url</h3><pre>http://localhost:8080/svc/types/jmtest</pre></div><div><h3>method</h3><pre>PUT</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 1013
 Host: localhost:8080
@@ -220,7 +221,7 @@ Date: Mon, 14 Sep 2015 07:38:41 GMT
 Connection: close
 </pre></div><div><h3>responseData</h3><pre>{
 	"acknowledged": true
-}</pre></div></div><div><h1>创建文档_流</h1><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>创建文档_流</h1><div><h3>url</h3><pre>http://localhost:8080/svc/jmtest</pre></div><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Length: 1121
 Content-Type: multipart/form-data; boundary=wEL91a7wsG_lEC1kaPRLa9GR9cNQFkl
 Host: localhost:8080
@@ -275,7 +276,7 @@ Connection: close
 	"_id": "AU_KzN73jubKdypdH3Du",
 	"_version": 1,
 	"_created": true
-}</pre></div></div><div><h1>创建文档</h1><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>创建文档</h1><div><h3>url</h3><pre>http://localhost:8080/svc/jmtest</pre></div><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 47
 Host: localhost:8080
@@ -302,7 +303,7 @@ Connection: close
 	"_id": "AU_KzN8WjubKdypdH3Dw",
 	"_version": 1,
 	"_created": true
-}</pre></div></div><div><h1>获取文档</h1><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>获取文档</h1><div><h3>url</h3><pre>http://localhost:8080/svc/jmtest/AU_KzN8WjubKdypdH3Dw</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
 Authorization: Basic YWRtaW46MTIzNDU2
@@ -339,7 +340,7 @@ Connection: close
 	"_version": 1,
 	"createdOn": "2015-09-14T15:38:41.382",
 	"_found": true
-}</pre></div></div><div><h1>获取文档_流_元数据</h1><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>获取文档_流_元数据</h1><div><h3>url</h3><pre>http://localhost:8080/svc/jmtest/AU_KzN73jubKdypdH3Du/_streams</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
 Authorization: Basic YWRtaW46MTIzNDU2
@@ -362,7 +363,7 @@ Connection: close
 		"streamName": "stream",
 		"contentType": ""
 	}
-]</pre></div></div><div><h1>获取文档_流</h1><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+]</pre></div></div><div><h1>获取文档_流</h1><div><h3>url</h3><pre>http://localhost:8080/svc/jmtest/AU_KzN73jubKdypdH3Du/_streams/TE9TRl9MaWxhbmRyYSBOZXJhbWFuaV8xNDQyMjE0OTk0MTUzLDQxOTIsMjYy?accept=image/jpeg</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
 Authorization: Basic YWRtaW46MTIzNDU2
@@ -383,7 +384,7 @@ Connection: close
 | | | | |   / _ \| '_ \| __/ _ \ '_ \| __|
 | |_| | |__| (_) | | | | ||  __/ | | | |_
  \__,_|\____\___/|_| |_|\__\___|_| |_|\__|
-  :: Nikoyo uContent ::        (v8.0.0.RELEASE)</pre></div></div><div><h1>查询文档</h1><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+  :: Nikoyo uContent ::        (v8.0.0.RELEASE)</pre></div></div><div><h1>查询文档</h1><div><h3>url</h3><pre>http://localhost:8080/svc/jmtest</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
@@ -403,7 +404,7 @@ Connection: close
 </pre></div><div><h3>responseData</h3><pre>{
 	"total": 0,
 	"documents": []
-}</pre></div></div><div><h1>删除文档</h1><div><h3>method</h3><pre>DELETE</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>删除文档</h1><div><h3>url</h3><pre>http://localhost:8080/svc/jmtest/AU_KzN8WjubKdypdH3Dw</pre></div><div><h3>method</h3><pre>DELETE</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Length: 0
 Content-Type: text/plain; charset=UTF-8
 Host: localhost:8080
@@ -427,7 +428,7 @@ Connection: close
 	"_id": "AU_KzN8WjubKdypdH3Dw",
 	"_version": 2,
 	"_found": true
-}</pre></div></div><div><h1>创建组</h1><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>创建组</h1><div><h3>url</h3><pre>http://localhost:8080/svc/groups</pre></div><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 54
 Host: localhost:8080
@@ -454,7 +455,7 @@ Connection: close
 	"_id": "testg",
 	"_version": 19,
 	"created": true
-}</pre></div></div><div><h1>创建用户</h1><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>创建用户</h1><div><h3>url</h3><pre>http://localhost:8080/svc/users</pre></div><div><h3>method</h3><pre>POST</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 117
 Host: localhost:8080
@@ -483,7 +484,7 @@ Connection: close
 	"_id": "wangshushu",
 	"_version": 19,
 	"created": true
-}</pre></div></div><div><h1>组添加用户</h1><div><h3>method</h3><pre>PATCH</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>组添加用户</h1><div><h3>url</h3><pre>http://localhost:8080/svc/groups/testg</pre></div><div><h3>method</h3><pre>PATCH</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 24
 Host: localhost:8080
@@ -511,7 +512,7 @@ Connection: close
 	"_id": "testg",
 	"_version": 20,
 	"_isCreated": false
-}</pre></div></div><div><h1>获取用户</h1><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>获取用户</h1><div><h3>url</h3><pre>http://localhost:8080/svc/users/wangshushu</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
@@ -538,7 +539,7 @@ Connection: close
 	"userId": "wangshushu",
 	"createdOn": "2015-09-14T07:38:41.561Z",
 	"email": "wangshushu@caoliu.com"
-}</pre></div></div><div><h1>修改用户</h1><div><h3>method</h3><pre>PATCH</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>修改用户</h1><div><h3>url</h3><pre>http://localhost:8080/svc/users/wangshushu</pre></div><div><h3>method</h3><pre>PATCH</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 28
 Host: localhost:8080
@@ -564,7 +565,7 @@ Connection: close
 	"_id": "wangshushu",
 	"_version": 20,
 	"_isCreated": false
-}</pre></div></div><div><h1>查询用户</h1><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>查询用户</h1><div><h3>url</h3><pre>http://localhost:8080/svc/users?query=%7B%22term%22%3A+%7B%22userName%22%3A+%22%E5%8F%94%E5%8F%94%22%7D%7D</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
@@ -584,7 +585,7 @@ Connection: close
 </pre></div><div><h3>responseData</h3><pre>{
 	"total": 0,
 	"users": []
-}</pre></div></div><div><h1>删除组</h1><div><h3>method</h3><pre>DELETE</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>删除组</h1><div><h3>url</h3><pre>http://localhost:8080/svc/groups/testg</pre></div><div><h3>method</h3><pre>DELETE</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 0
 Host: localhost:8080
@@ -608,7 +609,7 @@ Connection: close
 	"_id": "testg",
 	"_version": 21,
 	"found": true
-}</pre></div></div><div><h1>删除用户</h1><div><h3>method</h3><pre>DELETE</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>删除用户</h1><div><h3>url</h3><pre>http://localhost:8080/svc/users/wangshushu</pre></div><div><h3>method</h3><pre>DELETE</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Content-Length: 0
 Host: localhost:8080
@@ -632,7 +633,7 @@ Connection: close
 	"_id": "wangshushu",
 	"_version": 21,
 	"found": true
-}</pre></div></div><div><h1>删除文档类型</h1><div><h3>method</h3><pre>DELETE</pre></div><div><h3>requestHeader</h3><pre>Connection: close
+}</pre></div></div><div><h1>删除文档类型</h1><div><h3>url</h3><pre>http://localhost:8080/svc/types/jmtest</pre></div><div><h3>method</h3><pre>DELETE</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Length: 0
 Content-Type: text/plain; charset=ISO-8859-1
 Host: localhost:8080
