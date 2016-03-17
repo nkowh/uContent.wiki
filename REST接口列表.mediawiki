@@ -6,47 +6,35 @@ Host: localhost:8080
 User-Agent: Apache-HttpClient/4.2.6 (java 1.5)
 Authorization: Basic YWRtaW46MTIzNDU2
 </pre></div><div><h3>queryString</h3><pre>{
-	"name": "jmtest",
-	"displayName": "jmtest_name",
-	"description": "jmtest_description",
-	"properties": [
-		{
-			"name": "aaa",
-			"type": "string",
-			"pattern": "",
-			"promptMessage": "",
-			"index": "not_analyzed",
-			"defaultValue": "",
-			"indexAnalyzer": "",
-			"searchAnalyzer": "",
-			"required": false,
-			"order": 3
-		},
-		{
-			"name": "bbb",
-			"type": "integer",
-			"pattern": "",
-			"promptMessage": "",
-			"index": "not_analyzed",
-			"defaultValue": "",
-			"indexAnalyzer": "",
-			"searchAnalyzer": "",
-			"required": false,
-			"order": 2
-		},
-		{
-			"name": "ccc",
-			"type": "boolean",
-			"pattern": "",
-			"promptMessage": "",
-			"index": "not_analyzed",
-			"defaultValue": "",
-			"indexAnalyzer": "",
-			"searchAnalyzer": "",
-			"required": false,
-			"order": 1
-		}
-	]
+    "name": "jmeter",
+    "displayName": "jmeter_tset",
+    "description": "jmeter_desc",
+    "properties": [
+        {
+            "name": "aaa",
+            "type": "string",
+            "pattern": "",
+            "promptMessage": "",
+            "required": false,
+            "order": 1,
+            "index": "not_analyzed",
+            "analyzer": "",
+            "defaultValue": "",
+            "null": ""
+        },
+        {
+            "name": "bbb",
+            "type": "integer",
+            "pattern": "",
+            "promptMessage": "",
+            "required": false,
+            "order": 2,
+            "index": "not_analyzed",
+            "analyzer": "",
+            "defaultValue": "",
+            "null": ""
+        }
+    ]
 }</pre></div><div><h3>responseHeader</h3><pre>HTTP/1.1 200 OK
 Server: Apache-Coyote/1.1
 Access-Control-Allow-Origin: *
