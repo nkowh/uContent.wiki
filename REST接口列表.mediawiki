@@ -67,18 +67,24 @@ Content-Length: 161
 Date: Mon, 14 Sep 2015 07:38:41 GMT
 Connection: close
 </pre></div><div><h3>responseData</h3><pre>{
-	"documentTypes": [
-		{
-			"name": "testy",
-			"displayName": "testy",
-			"description": "testy"
-		},
-		{
-			"name": "jmtest",
-			"displayName": "jmtest_name",
-			"description": "jmtest_description"
-		}
-	]
+    "total": 3,
+    "documentTypes": [
+        {
+            "displayName": "jmeter_test",
+            "name": "jmeter",
+            "description": "jmeter_desc"
+        },
+        {
+            "displayName": "test",
+            "name": "test",
+            "description": "test"
+        },
+        {
+            "displayName": "视频播放测试类型",
+            "name": "test",
+            "description": "视频播放测试类型"
+        }
+    ]
 }</pre></div></div><div><h1>获取文档类型</h1><div><h3>url</h3><pre>http://localhost:8080/svc/types/jmtest</pre></div><div><h3>method</h3><pre>GET</pre></div><div><h3>requestHeader</h3><pre>Connection: close
 Content-Type: application/json
 Host: localhost:8080
